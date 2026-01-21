@@ -1,0 +1,7 @@
+{
+    "telegram_token": "8599501328:AAHIfzJJhKrEKjATqG_ZDv0NGeJ7l7-vCBE",
+    "admin_id": "5250495855",
+    "django_path": "C:\\Users\\putri\\ujian_platform\\manage.py",
+    "ngrok_path": "C:\\Users\\putri\\Downloads\\ngrok-v3-stable-windows-amd64\\ngrok.exe",
+    "allowed_users": ["5250495855"]
+}

@@ -1,0 +1,18 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>Import Data Peserta</title> 
+</head> 
+<body> 
+<h1>Import Data Peserta</h1> 
+<form method="post" enctype="multipart/form-data"> 
+{% csrf_token %} 
+<p>Pilih file CSV: <input type="file" name="csv_file" required></p> 
+<button type="submit">Import Data</button> 
+</form> 
+<h3>Format CSV:</h3> 
+<pre>nama,kelas,nis 
+Aldona Sintia Putri,X MEKATRONIKA 1,001 
+Aby Ahmad Andryanto,X MEKATRONIKA 1,002</pre> 
+</body> 
+</html> 

@@ -1,0 +1,247 @@
+{"timestamp": "2025-11-25 12:00:00", "student": "Test Student", "class": "X IPA 1", "violation": "FULLSCREEN_EXIT", "details": "User pressed F12", "warning": 1}
+{"timestamp": "2025-11-25 12:00:00", "student": "Test Student", "class": "X IPA 1", "violation": "FULLSCREEN_EXIT", "details": "User pressed F12", "warning": 1}
+{"timestamp": "25/11/2025, 19.28.42", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 1}
+{"timestamp": "25/11/2025, 19.28.42", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 2}
+{"timestamp": "25/11/2025, 19.28.45", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 3}
+{"timestamp": "25/11/2025, 19.28.45", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 4}
+{"timestamp": "25/11/2025, 19.28.46", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 5}
+{"timestamp": "25/11/2025, 19.28.46", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 6}
+{"timestamp": "25/11/2025, 19.28.50", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 7}
+{"timestamp": "25/11/2025, 19.28.50", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 8}
+{"timestamp": "25/11/2025, 19.28.54", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 9}
+{"timestamp": "25/11/2025, 19.28.54", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 10}
+{"timestamp": "25/11/2025, 19.29.34", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 11}
+{"timestamp": "25/11/2025, 19.29.36", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 12}
+{"timestamp": "25/11/2025, 19.29.41", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 15}
+{"timestamp": "25/11/2025, 19.29.44", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 16}
+{"timestamp": "25/11/2025, 19.32.51", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 6s", "warning": 1}
+{"timestamp": "25/11/2025, 19.33.01", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 7s", "warning": 2}
+{"timestamp": "25/11/2025, 19.33.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 3}
+{"timestamp": "25/11/2025, 19.33.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 4}
+{"timestamp": "25/11/2025, 19.33.09", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 5}
+{"timestamp": "25/11/2025, 19.46.28", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "25/11/2025, 19.46.31", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "25/11/2025, 19.46.34", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "25/11/2025, 19.59.22", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "25/11/2025, 20.10.59", "student": "AIRA SALSABILLA PUTRI RIYADI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "25/11/2025, 20.11.01", "student": "AIRA SALSABILLA PUTRI RIYADI", "class": "X MEKATRONIKA 1", "violation": "PAGE_HIDDEN", "details": "Left page for >2s", "warning": 2}
+{"timestamp": "25/11/2025, 20.11.20", "student": "AIRA SALSABILLA PUTRI RIYADI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 3}
+{"timestamp": "25/11/2025, 20.16.10", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 1}
+{"timestamp": "25/11/2025, 20.16.12", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "25/11/2025, 20.16.18", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "25/11/2025, 20.16.21", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "25/11/2025, 20.17.02", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 1}
+{"timestamp": "25/11/2025, 20.17.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 14s", "warning": 2}
+{"timestamp": "25/11/2025, 20.17.04", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 1}
+{"timestamp": "25/11/2025, 20.21.05", "student": "AIRA SALSABILLA PUTRI RIYADI", "class": "X MEKATRONIKA 1", "violation": "PAGE_HIDDEN", "details": "Left page for >2s", "warning": 1}
+{"timestamp": "25/11/2025, 20.21.08", "student": "AIRA SALSABILLA PUTRI RIYADI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 2}
+{"timestamp": "25/11/2025, 20.21.21", "student": "AIRA SALSABILLA PUTRI RIYADI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "25/11/2025, 20.21.37", "student": "AIRA SALSABILLA PUTRI RIYADI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 1}
+{"timestamp": "25/11/2025, 20.21.37", "student": "AIRA SALSABILLA PUTRI RIYADI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 2}
+{"timestamp": "25/11/2025, 20.29.08", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 30s", "warning": 1}
+{"timestamp": "25/11/2025, 20.29.24", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "25/11/2025, 20.29.26", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "25/11/2025, 20.47.08", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "25/11/2025, 20.47.23", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "25/11/2025, 20.47.26", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "25/11/2025, 20.47.27", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 4}
+{"timestamp": "25/11/2025, 20.50.29", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 1}
+{"timestamp": "25/11/2025, 21.01.31", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "25/11/2025, 21.01.38", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 2}
+{"timestamp": "25/11/2025, 21.03.12", "student": "AIRA SALSABILLA PUTRI RIYADI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "25/11/2025, 21.07.01", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_HIDDEN", "details": "Left page for >2s", "warning": 1}
+{"timestamp": "25/11/2025, 21.07.04", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 7s", "warning": 2}
+{"timestamp": "25/11/2025, 21.07.23", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "25/11/2025, 21.07.25", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_HIDDEN", "details": "Left page for >2s", "warning": 4}
+{"timestamp": "25/11/2025, 21.07.25", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 5}
+{"timestamp": "25/11/2025, 21.07.30", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 6}
+{"timestamp": "2025-11-25T14:12:41.470Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:12:53.702Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:12:55.003Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:12:55.734Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:13:02.500Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:13:03.221Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:25.829Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:50.946Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:50.958Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:50.964Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:50.968Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:50.971Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:50.976Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:51.026Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:51.204Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:51.215Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:51.224Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:51.246Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:51.248Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:51.250Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:51.252Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:51.254Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:52.525Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:52.826Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:52.844Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:52.924Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:53.027Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:53.125Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:54.322Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:54.326Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "2025-11-25T14:19:54.425Z", "student": "ALDONA SINTIA PUTRI", "class": "Unknown Class", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "26/11/2025, 08.29.02", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "26/11/2025, 08.29.05", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 2}
+{"timestamp": "26/11/2025, 08.29.55", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 22s", "warning": 1}
+{"timestamp": "26/11/2025, 08.29.56", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "26/11/2025, 08.29.58", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "26/11/2025, 08.30.06", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_HIDDEN", "details": "Left page for >2s", "warning": 1}
+{"timestamp": "26/11/2025, 08.51.54", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 2}
+{"timestamp": "26/11/2025, 09.22.44", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 20s", "warning": 1}
+{"timestamp": "26/11/2025, 09.22.55", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 7s", "warning": 2}
+{"timestamp": "26/11/2025, 09.22.58", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "26/11/2025, 09.23.02", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 4}
+{"timestamp": "26/11/2025, 09.23.02", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 5}
+{"timestamp": "26/11/2025, 09.23.02", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 6}
+{"timestamp": "26/11/2025, 09.23.02", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 7}
+{"timestamp": "26/11/2025, 09.23.02", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 8}
+{"timestamp": "26/11/2025, 09.23.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 9}
+{"timestamp": "26/11/2025, 09.23.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 10}
+{"timestamp": "26/11/2025, 09.23.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 11}
+{"timestamp": "26/11/2025, 09.23.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 12}
+{"timestamp": "26/11/2025, 09.23.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 13}
+{"timestamp": "26/11/2025, 09.23.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 14}
+{"timestamp": "26/11/2025, 09.23.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 15}
+{"timestamp": "26/11/2025, 09.28.40", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 19s", "warning": 1}
+{"timestamp": "26/11/2025, 09.28.50", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "26/11/2025, 09.28.55", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "26/11/2025, 09.28.57", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 4}
+{"timestamp": "26/11/2025, 09.29.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 5}
+{"timestamp": "26/11/2025, 09.29.04", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 6}
+{"timestamp": "26/11/2025, 09.29.05", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 7}
+{"timestamp": "26/11/2025, 09.29.05", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 17s", "warning": 8}
+{"timestamp": "26/11/2025, 09.29.22", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_HIDDEN", "details": "Left page for >2s", "warning": 1}
+{"timestamp": "26/11/2025, 09.30.49", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 100s", "warning": 2}
+{"timestamp": "26/11/2025, 09.30.52", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 3}
+{"timestamp": "26/11/2025, 09.30.52", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 4}
+{"timestamp": "26/11/2025, 09.30.53", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 5}
+{"timestamp": "26/11/2025, 09.30.53", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 6}
+{"timestamp": "26/11/2025, 09.30.53", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 7}
+{"timestamp": "26/11/2025, 09.30.53", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 8}
+{"timestamp": "26/11/2025, 09.30.53", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 9}
+{"timestamp": "26/11/2025, 09.30.53", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 10}
+{"timestamp": "26/11/2025, 09.30.54", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 11}
+{"timestamp": "26/11/2025, 09.31.06", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 6s", "warning": 1}
+{"timestamp": "26/11/2025, 09.31.08", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 2}
+{"timestamp": "26/11/2025, 09.48.49", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 1}
+{"timestamp": "26/11/2025, 09.48.49", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 2}
+{"timestamp": "26/11/2025, 09.48.49", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 3}
+{"timestamp": "26/11/2025, 09.48.49", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 4}
+{"timestamp": "26/11/2025, 09.48.49", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 5}
+{"timestamp": "26/11/2025, 09.48.49", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 6}
+{"timestamp": "26/11/2025, 09.48.50", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 7}
+{"timestamp": "26/11/2025, 09.48.50", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 8}
+{"timestamp": "26/11/2025, 09.48.50", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 9}
+{"timestamp": "26/11/2025, 09.48.50", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 10}
+{"timestamp": "26/11/2025, 09.48.50", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 11}
+{"timestamp": "26/11/2025, 09.48.50", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 12}
+{"timestamp": "26/11/2025, 09.48.50", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 13}
+{"timestamp": "26/11/2025, 09.48.50", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 14}
+{"timestamp": "26/11/2025, 09.48.50", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 15}
+{"timestamp": "26/11/2025, 09.48.50", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 16}
+{"timestamp": "26/11/2025, 09.48.51", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 17}
+{"timestamp": "26/11/2025, 09.48.51", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Alat Developer", "details": "Mengaktifkan alat developer", "warning": 18}
+{"timestamp": "26/11/2025, 09.48.51", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "26/11/2025, 09.48.57", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "26/11/2025, 09.49.10", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "26/11/2025, 09.49.11", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "26/11/2025, 09.50.40", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "26/11/2025, 09.50.47", "student": "ALDONA SINTIA PUTRI", "class": "TIDAK DIKETAHUI", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "26/11/2025, 11.18.55", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "26/11/2025, 11.18.56", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 2}
+{"timestamp": "26/11/2025, 11.18.58", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "26/11/2025, 11.21.00", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 13s", "warning": 1}
+{"timestamp": "26/11/2025, 11.21.03", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "26/11/2025, 11.21.05", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 3}
+{"timestamp": "26/11/2025, 11.21.07", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 4}
+{"timestamp": "26/11/2025, 11.26.31", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "26/11/2025, 11.26.34", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 2}
+{"timestamp": "26/11/2025, 11.26.40", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 9s", "warning": 3}
+{"timestamp": "26/11/2025, 11.26.55", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 4}
+{"timestamp": "26/11/2025, 11.27.12", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "26/11/2025, 11.27.13", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 2}
+{"timestamp": "26/11/2025, 11.27.14", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "26/11/2025, 11.27.15", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 4}
+{"timestamp": "26/11/2025, 11.27.15", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 5}
+{"timestamp": "26/11/2025, 11.27.19", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 6}
+{"timestamp": "26/11/2025, 11.31.15", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 14s", "warning": 1}
+{"timestamp": "26/11/2025, 11.31.37", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 5s", "warning": 2}
+{"timestamp": "26/11/2025, 11.31.40", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "26/11/2025, 11.31.41", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 4}
+{"timestamp": "26/11/2025, 11.31.45", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 8s", "warning": 5}
+{"timestamp": "26/11/2025, 11.31.45", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 6}
+{"timestamp": "26/11/2025, 11.32.41", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_HIDDEN", "details": "Left page for >2s", "warning": 1}
+{"timestamp": "26/11/2025, 11.32.49", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 11s", "warning": 2}
+{"timestamp": "26/11/2025, 11.32.50", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 3}
+{"timestamp": "26/11/2025, 11.42.13", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 1}
+{"timestamp": "26/11/2025, 11.42.23", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "26/11/2025, 11.42.25", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 2}
+{"timestamp": "26/11/2025, 11.42.25", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 3}
+{"timestamp": "26/11/2025, 11.42.27", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 4}
+{"timestamp": "26/11/2025, 11.42.27", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 5}
+{"timestamp": "26/11/2025, 11.42.30", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 6}
+{"timestamp": "26/11/2025, 11.42.31", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 7}
+{"timestamp": "26/11/2025, 11.43.35", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_HIDDEN", "details": "Left page for >2s", "warning": 1}
+{"timestamp": "26/11/2025, 11.43.38", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "26/11/2025, 11.43.44", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_HIDDEN", "details": "Left page for >2s", "warning": 3}
+{"timestamp": "26/11/2025, 11.43.59", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 4}
+{"timestamp": "26/11/2025, 11.43.59", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 5}
+{"timestamp": "26/11/2025, 11.43.59", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 6}
+{"timestamp": "26/11/2025, 12.00.01", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "26/11/2025, 12.00.09", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 1}
+{"timestamp": "26/11/2025, 12.03.52", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "26/11/2025, 12.04.04", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 2}
+{"timestamp": "26/11/2025, 12.04.04", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 3}
+{"timestamp": "26/11/2025, 12.04.04", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 4}
+{"timestamp": "26/11/2025, 12.04.04", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 5}
+{"timestamp": "26/11/2025, 12.04.05", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 6}
+{"timestamp": "26/11/2025, 12.04.05", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 7}
+{"timestamp": "26/11/2025, 12.04.05", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 8}
+{"timestamp": "26/11/2025, 12.04.05", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Used back button", "warning": 9}
+{"timestamp": "26/11/2025, 12.07.32", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 13s", "warning": 1}
+{"timestamp": "26/11/2025, 12.07.36", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "26/11/2025, 12.07.39", "student": "Unknown Student", "class": "TIDAK DIKETAHUI", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 3}
+{"timestamp": "26/11/2025, 12.07.44", "student": "Unknown Student", "class": "TIDAK DIKETAHUI", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 4}
+{"timestamp": "26/11/2025, 12.14.06", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 1}
+{"timestamp": "26/11/2025, 12.14.09", "student": "Unknown Student", "class": "TIDAK DIKETAHUI", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 2}
+{"timestamp": "26/11/2025, 12.14.14", "student": "Unknown Student", "class": "TIDAK DIKETAHUI", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 3}
+{"timestamp": "26/11/2025, 12.16.41", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_HIDDEN", "details": "Left page for >2s", "warning": 1}
+{"timestamp": "26/11/2025, 12.16.45", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 7s", "warning": 2}
+{"timestamp": "26/11/2025, 12.21.11", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 216s", "warning": 3}
+{"timestamp": "26/11/2025, 12.21.16", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 4}
+{"timestamp": "26/11/2025, 12.21.29", "student": "Unknown Student", "class": "TIDAK DIKETAHUI", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 5}
+{"timestamp": "26/11/2025, 12.21.30", "student": "Unknown Student", "class": "TIDAK DIKETAHUI", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 6}
+{"timestamp": "26/11/2025, 12.21.32", "student": "Unknown Student", "class": "TIDAK DIKETAHUI", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 7}
+{"timestamp": "26/11/2025, 12.25.21", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 47s", "warning": 1}
+{"timestamp": "26/11/2025, 12.25.31", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "FULLSCREEN_EXIT", "details": "User left fullscreen", "warning": 2}
+{"timestamp": "26/11/2025, 14.38.53", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 55s", "warning": 1}
+{"timestamp": "26/11/2025, 14.39.53", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 10s", "warning": 1}
+{"timestamp": "26/11/2025, 14.41.27", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "PAGE_NAVIGATION", "details": "Tried to leave exam page", "warning": 1}
+{"timestamp": "26/11/2025, 14.42.08", "student": "AIRA SALSABILLA PUTRI RIYADI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 7s", "warning": 1}
+{"timestamp": "26/11/2025, 14.52.40", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 8s", "warning": 1}
+{"timestamp": "26/11/2025, 14.52.43", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "EXAM_COMPLETED", "details": "Siswa telah menyelesaikan ujian dan mengklik tombol selesai", "warning": 0}
+{"timestamp": "26/11/2025, 16.03.45", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 12s", "warning": 1}
+{"timestamp": "26/11/2025, 16.03.48", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "EXAM_COMPLETED", "details": "Siswa telah menyelesaikan ujian dan mengklik tombol selesai", "warning": 0}
+{"timestamp": "26/11/2025, 16.11.45", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 9s", "warning": 1}
+{"timestamp": "26/11/2025, 16.11.50", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "EXAM_COMPLETED", "details": "PERINGATAN SISWA MENYELESAIKAN UJIAN ‼️📚\n\n👤 Siswa: ALDONA SINTIA PUTRI\n🏫 Kelas: X MEKATRONIKA 1\n📚 Ujian: UJIAN BAHASA INGGRIS\n💻 Platform: Desktop\n⏰ Waktu: 26/11/2025, 16.11.50\n✅ SUDAH MENYELESAIKAN UJIAN", "warning": 0}
+{"timestamp": "26/11/2025, 16.24.43", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 8s", "warning": 1}
+{"timestamp": "26/11/2025, 16.24.45", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "27/11/2025, 11.27.57", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 11s", "warning": 1}
+{"timestamp": "27/11/2025, 11.27.59", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "27/11/2025, 11.32.46", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 10s", "warning": 1}
+{"timestamp": "27/11/2025, 11.32.49", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "27/11/2025, 11.43.21", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 13s", "warning": 1}
+{"timestamp": "27/11/2025, 11.43.23", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "27/11/2025, 11.54.09", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 16s", "warning": 1}
+{"timestamp": "27/11/2025, 11.54.11", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "27/11/2025, 11.57.12", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "27/11/2025, 11.58.26", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 15s", "warning": 1}
+{"timestamp": "27/11/2025, 11.58.28", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "Unknown Violation", "details": "No details", "warning": 0}
+{"timestamp": "27/11/2025, 12.17.15", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "WINDOW_SWITCH", "details": "Switched app for 11s", "warning": 1}
+{"timestamp": "27/11/2025, 12.17.17", "student": "ALDONA SINTIA PUTRI", "class": "X MEKATRONIKA 1", "violation": "Unknown Violation", "details": "No details", "warning": 0}
